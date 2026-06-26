@@ -1,4 +1,4 @@
-# 🦇 Batman Mission Control
+# 🦇 Batman Mission Control 
 
 A premium Batman-themed productivity dashboard built with React, TypeScript, and TailwindCSS.
 
